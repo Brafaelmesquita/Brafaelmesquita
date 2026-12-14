@@ -2,7 +2,7 @@
 
 Data analyst based in Dublin. I build the full path from raw data to a decision:
 Python ETL, SQL, dimensional models and Power BI reports.
-Open to remote or hybrid data and BI roles.
+Open to remote or hybrid data and BI roles, and willing to relocate.
 
 **Stack:** SQL (MySQL, BigQuery) · Python (pandas) · Power BI (DAX, Power Query) · Tableau · Excel · Git
 
