@@ -1,16 +1,16 @@
-## Hi there 👋
+# Rafael de Mesquita Carvalho
 
-<!--
-**Brafaelmesquita/Brafaelmesquita** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data analyst based in Dublin. I build the full path from raw data to a decision:
+Python ETL, SQL, dimensional models and Power BI reports.
+Open to remote or hybrid data and BI roles.
 
-Here are some ideas to get you started:
+**Stack:** SQL (MySQL, BigQuery) · Python (pandas) · Power BI (DAX, Power Query) · Tableau · Excel · Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+- **[Streaming User Behaviour Analysis](https://github.com/Brafaelmesquita/music-streaming-analytics-pbi)**:
+  churn and engagement analysis of 50k user records in Python and Power BI (synthetic dataset).
+- **Out-of-Home audience analytics** (freelance, 2026): Python ETL over 21M rows
+  and a Power BI star schema. Private repository, code walkthrough on request.
+
+[LinkedIn](https://www.linkedin.com/in/rafael-mesquita)
